@@ -1,0 +1,17 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1524);--ink:light-dark(#1b2236,#e9ecf4);--mute:light-dark(#6b7287,#9aa3b8);--line:light-dark(#e6e8ef,#252e44);--navy:#1d2a4d;--gold:#d4a843;--link:light-dark(#2f5fb3,#7fa6ea)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+header{background:var(--navy);color:#f4f1e8;padding:36px 20px 30px;position:relative}
+header .in,main{max-width:720px;margin:0 auto}
+header .rib{position:absolute;top:0;right:max(24px,8vw);width:22px;height:62px;background:var(--gold);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+header small{color:var(--gold);font-weight:700;letter-spacing:.02em}
+header h1{margin:6px 0 0;font-size:26px;line-height:1.35}
+main{padding:28px 20px 56px}
+h2{font-size:18px;margin:30px 0 8px}
+ul{padding-left:20px;margin:6px 0}
+a{color:var(--link)}
+.box{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:18px 0}
+.mute{color:var(--mute);font-size:14px}
+.blank{background:#d4a84333;border-radius:6px;padding:0 6px}
+nav{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
+nav a{margin-right:16px}
